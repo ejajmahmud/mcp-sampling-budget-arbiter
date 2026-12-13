@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-sampling-budget-arbiter"
+version = "0.1.0"
+description = "Governs server-initiated MCP sampling/createMessage requests with per-server token and call budgets, model-preference allowlists, secret/PII redaction, and HITL gates"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+mcp-sampling-budget-arbiter = "mcp_sampling_budget_arbiter.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["mcp_sampling_budget_arbiter*"]
